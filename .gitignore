@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+*.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Node / KaTeX local modules
+node_modules/
+package-lock.json
+
+# Heavy generated outputs & transient build artifacts
+*.pdf
+compiled_notes.html
+assets_svg/
+output_md/
+output_rendered_md/
+progress_state.json
+render_report.json
+pdf_build_report.json
