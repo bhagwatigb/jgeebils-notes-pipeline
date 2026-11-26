@@ -1,0 +1,7 @@
+requests
+python-dotenv
+pymupdf
+rdkit
+matplotlib
+numpy
+pandas

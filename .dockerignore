@@ -1,0 +1,17 @@
+.env
+*.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+node_modules/
+*.pdf
+compiled_notes.html
+assets_svg/
+output_md/
+output_rendered_md/
+progress_state.json
+render_report.json
+pdf_build_report.json

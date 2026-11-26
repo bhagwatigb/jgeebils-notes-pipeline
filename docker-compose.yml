@@ -1,0 +1,17 @@
+services:
+  pipeline:
+    build: .
+    image: jgeebils-notes-pipeline:latest
+    container_name: jgeebils_pipeline
+    working_dir: /app
+    env_file:
+      - .env
+    environment:
+      - PYTHONPATH=/app:/broutegpt
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    volumes:
+      - ./:/app
+      - /app/node_modules
+      - ../broutegpt:/broutegpt:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
