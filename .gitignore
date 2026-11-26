@@ -1,4 +1,4 @@
-# Secrets & environment
+# Secrets & virtual environments
 .env
 *.env
 venv/
@@ -7,11 +7,11 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Node / KaTeX local modules
+# Node / KaTeX dependencies
 node_modules/
 package-lock.json
 
-# Heavy generated outputs & transient build artifacts
+# Heavy generated outputs & transient state
 *.pdf
 compiled_notes.html
 assets_svg/
